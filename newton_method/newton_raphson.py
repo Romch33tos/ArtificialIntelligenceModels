@@ -11,3 +11,6 @@ def compute_gradient(func, point, step=1e-8):
 def compute_hessian(func, point, step=1e-5):
     ...
     return 0.5 * (hessian + hessian.T)
+
+def is_positive_definite(matrix):
+    ...
