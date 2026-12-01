@@ -2,15 +2,11 @@ import time
 import numpy as np
 from scipy.optimize import approx_fprime, minimize_scalar
 
-
 def objective_function(point):
     return 4.0 * (point[0] - 5.0) ** 2 + (point[1] - 6.0) ** 2
 
-
-# Расчет градиента по готовой функции библиотеки scipy
 def compute_gradient(func, point, step=1e-8):
     return approx_fprime(point, func, step)
-
 
 def compute_hessian(func, point, step=1e-5):
     dimension = len(point)
@@ -23,11 +19,8 @@ def compute_hessian(func, point, step=1e-5):
         grad_forward = compute_gradient(func, point_forward)
         grad_backward = compute_gradient(func, point_backward)
         hessian[i, :] = (grad_forward - grad_backward) / (2.0 * step)
-    # симметризация матрицы для избежания ошибки вывода
     return 0.5 * (hessian + hessian.T)
 
-
-# проверка на положительную определенность
 def is_positive_definite(matrix):
     if not np.allclose(matrix, matrix.T, atol=1e-8):
         return False
@@ -37,8 +30,6 @@ def is_positive_definite(matrix):
     except np.linalg.LinAlgError:
         return False
 
-
-# Одномерную минимизацию проводим с помощью готовой функции
 def line_search(func, point, direction):
     phi = lambda t: func(point + t * direction)
     result = minimize_scalar(
@@ -48,7 +39,6 @@ def line_search(func, point, direction):
         options={'xatol': 1e-10}
     )
     return result.x
-
 
 def newton_method(func, initial_point, eps1=1e-6, eps2=1e-6, max_iterations=100):
     current_point = np.array(initial_point, dtype=float)
