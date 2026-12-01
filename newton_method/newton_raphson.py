@@ -17,3 +17,6 @@ def is_positive_definite(matrix):
 
 def line_search(func, point, direction):
     ...
+
+def newton_method(func, initial_point, eps1=1e-6, eps2=1e-6, max_iterations=100):
+    ...
