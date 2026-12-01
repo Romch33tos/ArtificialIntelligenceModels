@@ -14,3 +14,6 @@ def compute_hessian(func, point, step=1e-5):
 
 def is_positive_definite(matrix):
     ...
+
+def line_search(func, point, direction):
+    ...
