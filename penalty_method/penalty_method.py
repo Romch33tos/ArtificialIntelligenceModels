@@ -28,3 +28,7 @@ def solve_penalty_method(
 
   current_point = list(initial_point)
   current_penalty = initial_penalty
+
+  external_iterations = 0
+  final_penalty_value = 0.0
+  history = []
