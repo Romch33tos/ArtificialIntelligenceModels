@@ -14,6 +14,7 @@ def inequality_constraint(x):
 def penalty_value(x, equality_functions, inequality_functions):
 def augmented_function(x, r, objective_fn, equality_functions, inequality_functions):
   return objective_fn(x) + (r / 2.0) * penalty_value(x, equality_functions, inequality_functions)
+
 def solve_penalty_method(
   objective_fn,
   equality_functions,
@@ -24,3 +25,6 @@ def solve_penalty_method(
   tolerance,
   max_external_iterations=100
 ):
+
+  current_point = list(initial_point)
+  current_penalty = initial_penalty
