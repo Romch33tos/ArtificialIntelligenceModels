@@ -6,3 +6,5 @@ def equality_constraint(x):
 
 def inequality_constraint(x):
   return x[0] + x[1] - 2.0
+
+  equality_sum = sum(fn(x) ** 2 for fn in equality_functions)
