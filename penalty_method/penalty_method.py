@@ -71,3 +71,8 @@ def solve_penalty_method(
     "history": history,
   }
 def print_iteration_table(history):
+    print()
+  print("  ХОД ИТЕРАЦИЙ")
+  print("  " + "-" * 84)
+  print(f"  {'k':>3} | {'r':>10} | {'x1':>12} | {'x2':>12} | {'f(x)':>12} | {'P(x,r)':>12}")
+  print("  " + "-" * 84)
