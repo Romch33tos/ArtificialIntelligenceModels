@@ -76,3 +76,9 @@ def print_iteration_table(history):
   print("  " + "-" * 84)
   print(f"  {'k':>3} | {'r':>10} | {'x1':>12} | {'x2':>12} | {'f(x)':>12} | {'P(x,r)':>12}")
   print("  " + "-" * 84)
+  for row in history:
+    print(
+      f"  {row['iter']:>3} | {row['r']:>10.3e} | {row['x1']:>12.6f} | "
+      f"{row['x2']:>12.6f} | {row['f']:>12.6f} | {row['P']:>12.3e}"
+    )
+  print("  " + "-" * 84)
