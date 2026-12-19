@@ -93,3 +93,4 @@ def print_report(result, elapsed_time):
   print(f"  Количество итераций      : {result['iterations']}")
   print(f"  Затраченное время        : {elapsed_time:.6f} с")
   print(line)
+def main():
