@@ -112,3 +112,5 @@ def main():
     tolerance,
   )
   elapsed_time = time.perf_counter() - start_time
+  print_iteration_table(result["history"])
+  print_report(result, elapsed_time)
