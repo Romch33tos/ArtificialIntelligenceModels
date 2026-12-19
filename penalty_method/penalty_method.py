@@ -38,3 +38,9 @@ def solve_penalty_method(
       return augmented_function(
         x, current_penalty, objective_fn, equality_functions, inequality_functions
       )
+          result = minimize(
+      augmented,
+      current_point,
+      method="Nelder-Mead",
+      options={"xatol": 1e-8, "fatol": 1e-8, "maxiter": 5000}
+    )
