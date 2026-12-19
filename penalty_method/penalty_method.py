@@ -34,3 +34,7 @@ def solve_penalty_method(
   history = []
 
   while external_iterations < max_external_iterations:
+    def augmented(x):
+      return augmented_function(
+        x, current_penalty, objective_fn, equality_functions, inequality_functions
+      )
