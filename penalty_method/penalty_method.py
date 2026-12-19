@@ -90,3 +90,4 @@ def print_report(result, elapsed_time):
   print(line)
   print(f"  Значение целевой функции : f(x*) = {result['objective_value']:.10f}")
   print(f"  Значение штрафной функции: P(x*) = {result['penalty_value']:.3e}")
+  print(f"  Количество итераций      : {result['iterations']}")
