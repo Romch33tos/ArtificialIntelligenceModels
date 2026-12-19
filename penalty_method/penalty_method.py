@@ -61,3 +61,4 @@ def solve_penalty_method(
     })
           if final_penalty_value <= tolerance:
       break
+    current_penalty *= penalty_multiplier
