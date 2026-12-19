@@ -101,3 +101,14 @@ def main():
   initial_penalty = 1.0
   penalty_multiplier = 10.0
   tolerance = 1e-6
+  start_time = time.perf_counter()
+  result = solve_penalty_method(
+    target_function,
+    equality_constraints,
+    inequality_constraints,
+    initial_point,
+    initial_penalty,
+    penalty_multiplier,
+    tolerance,
+  )
+  elapsed_time = time.perf_counter() - start_time
