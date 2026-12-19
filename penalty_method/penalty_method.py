@@ -63,3 +63,10 @@ def solve_penalty_method(
       break
     current_penalty *= penalty_multiplier
     external_iterations += 1
+  return {
+    "point": current_point,
+    "objective_value": objective_fn(current_point),
+    "penalty_value": final_penalty_value,
+    "iterations": external_iterations,
+    "history": history,
+  }
