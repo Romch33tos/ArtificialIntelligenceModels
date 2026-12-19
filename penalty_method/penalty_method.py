@@ -8,4 +8,5 @@ def inequality_constraint(x):
   return x[0] + x[1] - 2.0
 
   equality_sum = sum(fn(x) ** 2 for fn in equality_functions)
-    inequality_sum = sum(max(0.0, fn(x)) ** 2 for fn in inequality_functions)
+  inequality_sum = sum(max(0.0, fn(x)) ** 2 for fn in inequality_functions)
+    return equality_sum + inequality_sum
