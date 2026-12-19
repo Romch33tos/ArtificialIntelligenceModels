@@ -98,3 +98,6 @@ def main():
   equality_constraints = [equality_constraint]
   inequality_constraints = [inequality_constraint]
   initial_point = [0.0, 0.0]
+  initial_penalty = 1.0
+  penalty_multiplier = 10.0
+  tolerance = 1e-6
