@@ -82,3 +82,4 @@ def print_iteration_table(history):
       f"{row['x2']:>12.6f} | {row['f']:>12.6f} | {row['P']:>12.3e}"
     )
   print("  " + "-" * 84)
+def print_report(result, elapsed_time):
