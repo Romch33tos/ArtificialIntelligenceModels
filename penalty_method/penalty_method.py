@@ -83,3 +83,8 @@ def print_iteration_table(history):
     )
   print("  " + "-" * 84)
 def print_report(result, elapsed_time):
+    line = "=" * 60
+  print()
+  print(line)
+  print("  РЕЗУЛЬТАТ МЕТОДА ШТРАФОВ")
+  print(line)
