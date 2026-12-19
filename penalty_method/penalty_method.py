@@ -94,3 +94,7 @@ def print_report(result, elapsed_time):
   print(f"  Затраченное время        : {elapsed_time:.6f} с")
   print(line)
 def main():
+  target_function = objective
+  equality_constraints = [equality_constraint]
+  inequality_constraints = [inequality_constraint]
+  initial_point = [0.0, 0.0]
