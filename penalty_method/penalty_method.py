@@ -46,3 +46,5 @@ def solve_penalty_method(
     )
     if not result.success and result.x is None:
       break
+    if not result.success and result.x is None:
+      break
