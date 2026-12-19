@@ -70,3 +70,4 @@ def solve_penalty_method(
     "iterations": external_iterations,
     "history": history,
   }
+def print_iteration_table(history):
