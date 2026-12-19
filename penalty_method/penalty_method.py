@@ -48,3 +48,6 @@ def solve_penalty_method(
       break
     if not result.success and result.x is None:
       break
+          final_penalty_value = (current_penalty / 2.0) * penalty_value(
+      current_point, equality_functions, inequality_functions
+    )
