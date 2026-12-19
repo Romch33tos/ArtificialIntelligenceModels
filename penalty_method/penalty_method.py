@@ -51,3 +51,11 @@ def solve_penalty_method(
           final_penalty_value = (current_penalty / 2.0) * penalty_value(
       current_point, equality_functions, inequality_functions
     )
+          history.append({
+      "iter": external_iterations,
+      "r": current_penalty,
+      "x1": current_point[0],
+      "x2": current_point[1],
+      "f": objective_fn(current_point),
+      "P": final_penalty_value,
+    })
