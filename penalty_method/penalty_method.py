@@ -88,3 +88,4 @@ def print_report(result, elapsed_time):
   print(line)
   print("  РЕЗУЛЬТАТ МЕТОДА ШТРАФОВ")
   print(line)
+  print(f"  Значение целевой функции : f(x*) = {result['objective_value']:.10f}")
