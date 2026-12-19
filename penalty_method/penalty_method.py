@@ -44,3 +44,5 @@ def solve_penalty_method(
       method="Nelder-Mead",
       options={"xatol": 1e-8, "fatol": 1e-8, "maxiter": 5000}
     )
+    if not result.success and result.x is None:
+      break
