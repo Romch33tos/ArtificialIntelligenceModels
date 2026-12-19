@@ -59,3 +59,5 @@ def solve_penalty_method(
       "f": objective_fn(current_point),
       "P": final_penalty_value,
     })
+          if final_penalty_value <= tolerance:
+      break
