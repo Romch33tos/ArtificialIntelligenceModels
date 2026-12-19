@@ -3,3 +3,6 @@ def objective(x):
 
 def equality_constraint(x):
   return x[0] - 1.0
+
+def inequality_constraint(x):
+  return x[0] + x[1] - 2.0
